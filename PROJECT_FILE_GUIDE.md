@@ -23,10 +23,6 @@ React page -> client/src/api/axios.js -> Express route -> controller -> service 
 
 General project notes. Use this as the first place for setup instructions if maintained.
 
-### `USE_CASE_DIAGRAM.md`
-
-Use case documentation for project actors and scenarios.
-
 ### `PROJECT_FILE_GUIDE.md`
 
 This file. It explains the structure and important code.
