@@ -1,0 +1,347 @@
+.reception-dashboard {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.reception-dashboard-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+}
+
+.reception-dashboard-header h1 {
+  margin: 0 0 8px;
+  color: #14532d;
+}
+
+.reception-dashboard-header p {
+  margin: 0;
+  color: #6b7280;
+  font-weight: 600;
+}
+
+.reception-dashboard-header button {
+  padding: 13px 18px;
+  border: none;
+  border-radius: 12px;
+  background-color: #2563eb;
+  color: white;
+  font-weight: 900;
+  cursor: pointer;
+}
+
+.reception-dashboard-header button:hover {
+  background-color: #1d4ed8;
+}
+
+.reception-stats-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 18px;
+}
+
+.reception-stat-card {
+  padding: 22px;
+  border-radius: 18px;
+  background-color: white;
+  border: 1px solid #e5e7eb;
+}
+
+.reception-stat-card span {
+  display: block;
+  margin-bottom: 12px;
+  color: #14532d;
+  font-weight: 900;
+}
+
+.reception-stat-card strong {
+  display: block;
+  color: #2563eb;
+  font-size: 40px;
+  line-height: 1;
+}
+
+.reception-stat-card p {
+  margin: 10px 0 0;
+  color: #6b7280;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.reception-stat-card.urgent strong {
+  color: #d97706;
+}
+
+.reception-stat-card.success strong {
+  color: #166534;
+}
+
+.reception-quick-actions {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 14px;
+}
+
+.reception-quick-actions a,
+.reception-quick-actions button {
+  padding: 15px 18px;
+  border-radius: 16px;
+  background-color: #eff6ff;
+  color: #1d4ed8;
+  text-decoration: none;
+  font-weight: 900;
+  text-align: center;
+  border: 1px solid #bfdbfe;
+  transition: 0.2s ease;
+  cursor: pointer;
+  font: inherit;
+}
+
+.reception-quick-actions a:hover,
+.reception-quick-actions button:hover {
+  background-color: #dbeafe;
+  transform: translateY(-1px);
+}
+
+.reception-dashboard-grid {
+  display: grid;
+  grid-template-columns: 1fr 1.3fr;
+  gap: 24px;
+  align-items: start;
+}
+
+.reception-list-card {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.reception-card-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 18px;
+}
+
+.reception-card-header h2,
+.reception-summary-card h2 {
+  margin: 0 0 6px;
+  color: #14532d;
+}
+
+.reception-card-header p {
+  margin: 0;
+  color: #6b7280;
+  font-weight: 600;
+}
+
+.reception-card-header a {
+  padding: 10px 14px;
+  border-radius: 999px;
+  background-color: #eff6ff;
+  color: #1d4ed8;
+  text-decoration: none;
+  font-size: 13px;
+  font-weight: 900;
+  white-space: nowrap;
+}
+
+.reception-card-header a:hover {
+  background-color: #dbeafe;
+}
+
+.reception-empty-box {
+  padding: 32px;
+  border-radius: 16px;
+  background-color: #f9fafb;
+  text-align: center;
+}
+
+.reception-empty-box h3 {
+  margin: 0 0 8px;
+  color: #14532d;
+}
+
+.reception-empty-box p {
+  margin: 0;
+  color: #6b7280;
+  font-weight: 600;
+}
+
+.reception-request-list,
+.reception-today-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.reception-request-card {
+  padding: 14px;
+  border-radius: 16px;
+  background-color: #f8fbff;
+  border: 1px solid #e5e7eb;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 12px;
+}
+
+.reception-request-card h3 {
+  margin: 0 0 4px;
+  color: #14532d;
+}
+
+.reception-request-card p {
+  margin: 0;
+  color: #2563eb;
+  font-weight: 800;
+}
+
+.reception-request-meta {
+  padding: 11px;
+  border-radius: 12px;
+  background-color: white;
+}
+
+.reception-request-meta span {
+  display: block;
+  margin-bottom: 5px;
+  color: #6b7280;
+  font-size: 12px;
+  font-weight: 900;
+}
+
+.reception-request-meta strong {
+  color: #111827;
+  font-size: 14px;
+}
+
+.reception-today-row {
+  display: grid;
+  grid-template-columns: 76px 1fr 130px auto;
+  gap: 12px;
+  align-items: center;
+  padding: 14px;
+  border-radius: 16px;
+  background-color: #f8fbff;
+  border: 1px solid #e5e7eb;
+}
+
+.reception-time-box {
+  padding: 10px;
+  border-radius: 12px;
+  background-color: white;
+  color: #2563eb;
+  font-weight: 900;
+  text-align: center;
+}
+
+.reception-today-main h3 {
+  margin: 0 0 4px;
+  color: #14532d;
+}
+
+.reception-today-main p {
+  margin: 0;
+  color: #6b7280;
+  font-weight: 700;
+}
+
+.reception-room-box {
+  padding: 10px;
+  border-radius: 12px;
+  background-color: white;
+  color: #111827;
+  font-weight: 900;
+  text-align: center;
+}
+
+.reception-status {
+  padding: 7px 10px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 900;
+  white-space: nowrap;
+}
+
+.reception-status.requested {
+  background-color: #fef3c7;
+  color: #92400e;
+}
+
+.reception-status.confirmed {
+  background-color: #dbeafe;
+  color: #1d4ed8;
+}
+
+.reception-status.completed {
+  background-color: #dcfce7;
+  color: #166534;
+}
+
+.reception-summary-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 14px;
+}
+
+.reception-summary-grid div {
+  padding: 16px;
+  border-radius: 16px;
+  background-color: #f8fbff;
+  border: 1px solid #e5e7eb;
+}
+
+.reception-summary-grid span {
+  display: block;
+  margin-bottom: 8px;
+  color: #6b7280;
+  font-size: 12px;
+  font-weight: 900;
+}
+
+.reception-summary-grid strong {
+  color: #14532d;
+  font-size: 28px;
+}
+
+@media (max-width: 1250px) {
+  .reception-stats-grid,
+  .reception-quick-actions {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .reception-dashboard-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 700px) {
+  .reception-dashboard-header,
+  .reception-card-header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .reception-stats-grid,
+  .reception-quick-actions,
+  .reception-summary-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .reception-dashboard-header button,
+  .reception-card-header a {
+    width: 100%;
+    text-align: center;
+  }
+
+  .reception-today-row {
+    grid-template-columns: 1fr;
+  }
+
+  .reception-time-box,
+  .reception-room-box {
+    text-align: left;
+  }
+}

@@ -1,0 +1,345 @@
+.notifications-page {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.notifications-top-card {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+}
+
+.refresh-button {
+  padding: 12px 18px;
+  border: none;
+  border-radius: 12px;
+  background-color: #2563eb;
+  color: white;
+  font-weight: 700;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.refresh-button:hover {
+  background-color: #1d4ed8;
+}
+
+.test-email-card {
+  max-width: 560px;
+}
+
+.test-email-form {
+  display: flex;
+  gap: 12px;
+  margin-top: 16px;
+}
+
+.test-email-form input {
+  flex: 1;
+  padding: 11px 12px;
+  border: 1px solid #d1d5db;
+  border-radius: 9px;
+  font-size: 14px;
+}
+
+.test-email-form button {
+  padding: 11px 16px;
+  border: none;
+  border-radius: 9px;
+  background-color: #2563eb;
+  color: white;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.test-email-form button:disabled {
+  background-color: #93c5fd;
+  cursor: not-allowed;
+}
+
+.client-notifications-card {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.client-notifications-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 18px;
+}
+
+.client-notifications-header h2 {
+  margin: 0 0 6px;
+  color: #14532d;
+}
+
+.client-notifications-header p {
+  margin: 0;
+  color: #6b7280;
+  font-weight: 600;
+}
+
+.client-notifications-header span {
+  min-width: 44px;
+  padding: 9px 12px;
+  border-radius: 12px;
+  background-color: #eff6ff;
+  color: #1d4ed8;
+  font-weight: 900;
+  text-align: center;
+}
+
+.client-notifications-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.client-notification-item {
+  display: grid;
+  grid-template-columns: 52px 1fr;
+  gap: 14px;
+  padding: 16px;
+  border-radius: 16px;
+  background-color: #f8fbff;
+  border: 1px solid #e5e7eb;
+}
+
+.client-notification-icon {
+  width: 52px;
+  height: 52px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 14px;
+  background-color: #dbeafe;
+  color: #1d4ed8;
+  font-size: 22px;
+  font-weight: 900;
+}
+
+.client-notification-icon.appointment_cancelled {
+  background-color: #fee2e2;
+  color: #991b1b;
+}
+
+.client-notification-icon.appointment_reminder {
+  background-color: #fef3c7;
+  color: #92400e;
+}
+
+.client-notification-content {
+  min-width: 0;
+}
+
+.client-notification-title-row {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 14px;
+}
+
+.client-notification-title-row h3 {
+  margin: 0;
+  color: #14532d;
+}
+
+.client-notification-title-row time {
+  color: #6b7280;
+  font-size: 13px;
+  font-weight: 800;
+  white-space: nowrap;
+}
+
+.client-notification-subject {
+  margin: 6px 0 0;
+  color: #111827;
+  font-weight: 900;
+}
+
+.client-notification-body {
+  margin: 8px 0 0;
+  color: #4b5563;
+  font-weight: 600;
+  line-height: 1.5;
+}
+
+.client-notification-meta {
+  display: inline-block;
+  margin-top: 12px;
+  padding: 7px 10px;
+  border-radius: 999px;
+  background-color: white;
+  color: #1d4ed8;
+  font-size: 12px;
+  font-weight: 900;
+}
+
+.client-notifications-empty {
+  padding: 34px;
+  border-radius: 16px;
+  background-color: #f9fafb;
+  text-align: center;
+}
+
+.client-notifications-empty h3 {
+  margin: 0 0 8px;
+  color: #14532d;
+}
+
+.client-notifications-empty p {
+  margin: 0;
+  color: #6b7280;
+  font-weight: 600;
+}
+
+.table-wrapper {
+  overflow-x: auto;
+}
+
+.notifications-table {
+  width: 100%;
+  min-width: 1100px;
+  border-collapse: collapse;
+  font-size: 14px;
+}
+
+.notifications-table th,
+.notifications-table td {
+  padding: 12px 10px;
+  border-bottom: 1px solid #e5e7eb;
+  text-align: left;
+  vertical-align: top;
+}
+
+.notifications-table th {
+  background-color: #f9fafb;
+  font-weight: 800;
+  color: #14532d;
+}
+
+.notification-type {
+  display: inline-block;
+  padding: 5px 10px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 800;
+  white-space: nowrap;
+}
+
+/* Appointment confirmation = blue */
+.notification-type.appointment_confirmation {
+  background-color: #dbeafe;
+  color: #1d4ed8;
+  border: 1px solid #60a5fa;
+}
+
+/* Appointment cancelled = red */
+.notification-type.appointment_cancelled {
+  background-color: #fee2e2;
+  color: #991b1b;
+  border: 1px solid #ef4444;
+}
+
+/* Appointment reminder = purple */
+.notification-type.appointment_reminder {
+  background-color: #ede9fe;
+  color: #5b21b6;
+  border: 1px solid #8b5cf6;
+}
+/* Vaccine reminder = green */
+.notification-type.vaccine_reminder {
+  background-color: #dcfce7;
+  color: #166534;
+  border: 1px solid #22c55e;
+}
+/* Follow-up reminder = orange */
+.notification-type.follow_up_reminder {
+  background-color: #fef3c7;
+  color: #92400e;
+  border: 1px solid #f59e0b;
+}
+/* Order status = light blue */
+.notification-type.order_status {
+  background-color: #e0f2fe;
+  color: #075985;
+  border: 1px solid #0ea5e9;
+}
+.notification-status {
+  display: inline-block;
+  padding: 4px 8px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 800;
+}
+
+.notification-status.pending {
+  background-color: #fef3c7;
+  color: #92400e;
+}
+
+.notification-status.sent {
+  background-color: #dcfce7;
+  color: #166534;
+}
+
+.notification-status.failed {
+  background-color: #fee2e2;
+  color: #991b1b;
+}
+
+.alert {
+  padding: 10px 12px;
+  border-radius: 8px;
+  font-size: 14px;
+}
+
+.alert-error {
+  background-color: #fee2e2;
+  color: #991b1b;
+}
+
+.alert-success {
+  background-color: #dcfce7;
+  color: #166534;
+}
+
+@media (max-width: 900px) {
+  .notifications-top-card {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .notifications-actions {
+    flex-direction: column;
+    align-items: stretch;
+    width: 100%;
+  }
+
+  .notifications-actions button {
+    width: 100%;
+  }
+
+  .test-email-form {
+    flex-direction: column;
+  }
+
+  .client-notification-title-row,
+  .client-notifications-header {
+    flex-direction: column;
+  }
+
+  .client-notification-title-row time {
+    white-space: normal;
+  }
+}
+
+@media (max-width: 650px) {
+  .client-notification-item {
+    grid-template-columns: 1fr;
+  }
+}

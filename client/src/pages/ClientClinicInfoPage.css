@@ -1,0 +1,372 @@
+.client-clinic-info-page {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.client-clinic-info-hero {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+}
+
+.client-clinic-info-hero h1,
+.client-clinic-section-header h2 {
+  margin: 0 0 8px;
+  color: #14532d;
+}
+
+.client-clinic-info-hero p,
+.client-clinic-section-header p {
+  margin: 0;
+  color: #6b7280;
+  font-weight: 600;
+}
+
+.client-clinic-info-hero button {
+  padding: 13px 18px;
+  border: none;
+  border-radius: 12px;
+  background-color: #2563eb;
+  color: white;
+  font-weight: 900;
+  cursor: pointer;
+}
+
+.client-clinic-info-hero button:hover {
+  background-color: #1d4ed8;
+}
+
+.client-clinic-section-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 18px;
+}
+
+.client-clinic-section-header button,
+.clinic-info-edit-button {
+  padding: 9px 13px;
+  border: none;
+  border-radius: 10px;
+  background-color: #eff6ff;
+  color: #1d4ed8;
+  font-weight: 900;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.client-clinic-section-header button:hover,
+.clinic-info-edit-button:hover {
+  background-color: #dbeafe;
+}
+
+.clinic-contact-card,
+.client-clinic-section {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.clinic-contact-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 14px;
+}
+
+.clinic-contact-item {
+  padding: 16px;
+  border-radius: 16px;
+  background-color: #f8fbff;
+  border: 1px solid #e5e7eb;
+  min-width: 0;
+}
+
+.clinic-contact-item span,
+.client-doctor-details span,
+.client-service-meta span {
+  display: block;
+  margin-bottom: 7px;
+  color: #6b7280;
+  font-size: 12px;
+  font-weight: 900;
+}
+
+.clinic-contact-item strong,
+.clinic-contact-item a {
+  color: #111827;
+  font-weight: 900;
+  text-decoration: none;
+  overflow-wrap: anywhere;
+}
+
+.clinic-contact-item a:hover {
+  color: #1d4ed8;
+}
+
+.client-doctors-grid,
+.client-services-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+}
+
+.client-doctor-card,
+.client-service-card {
+  padding: 18px;
+  border-radius: 16px;
+  background-color: #f8fbff;
+  border: 1px solid #e5e7eb;
+}
+
+.client-doctor-card {
+  display: grid;
+  grid-template-columns: 52px 1fr auto;
+  gap: 14px;
+  align-items: start;
+}
+
+.client-doctor-avatar {
+  width: 52px;
+  height: 52px;
+  border-radius: 14px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #dbeafe;
+  color: #1d4ed8;
+  font-size: 22px;
+  font-weight: 900;
+}
+
+.client-doctor-main h3,
+.client-service-card h3 {
+  margin: 0 0 6px;
+  color: #14532d;
+}
+
+.client-doctor-main p,
+.client-doctor-description,
+.client-service-card p {
+  margin: 0;
+  color: #6b7280;
+  font-weight: 600;
+  line-height: 1.5;
+}
+
+.client-doctor-details {
+  grid-column: 1 / -1;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 10px;
+}
+
+.client-doctor-details div {
+  min-width: 0;
+  padding: 12px;
+  border-radius: 12px;
+  background-color: white;
+}
+
+.client-doctor-details strong {
+  color: #111827;
+  font-size: 14px;
+  overflow-wrap: anywhere;
+}
+
+.client-doctor-description {
+  grid-column: 1 / -1;
+  padding-top: 2px;
+}
+
+.client-service-card {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.client-service-card-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 14px;
+}
+
+.client-service-card-header span {
+  padding: 7px 10px;
+  border-radius: 999px;
+  background-color: #dcfce7;
+  color: #166534;
+  font-size: 12px;
+  font-weight: 900;
+  white-space: nowrap;
+}
+
+.client-service-meta {
+  margin-top: auto;
+}
+
+.client-service-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-top: auto;
+}
+
+.client-service-meta span {
+  display: inline-block;
+  margin: 0;
+  padding: 8px 10px;
+  border-radius: 999px;
+  background-color: white;
+  color: #1d4ed8;
+}
+
+.client-clinic-empty {
+  padding: 32px;
+  border-radius: 16px;
+  background-color: #f9fafb;
+  text-align: center;
+}
+
+.client-clinic-empty h3 {
+  margin: 0 0 8px;
+  color: #14532d;
+}
+
+.client-clinic-empty p {
+  margin: 0;
+  color: #6b7280;
+  font-weight: 600;
+}
+
+.clinic-info-modal-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+  background-color: rgba(15, 23, 42, 0.55);
+}
+
+.clinic-info-modal-card {
+  width: min(720px, 100%);
+  max-height: calc(100vh - 48px);
+  overflow-y: auto;
+  padding: 24px;
+  border-radius: 18px;
+  background-color: white;
+  box-shadow: 0 24px 70px rgba(15, 23, 42, 0.22);
+}
+
+.clinic-info-modal-header {
+  display: flex;
+  justify-content: space-between;
+  gap: 18px;
+  margin-bottom: 18px;
+}
+
+.clinic-info-modal-header h2 {
+  margin: 0 0 6px;
+  color: #14532d;
+}
+
+.clinic-info-modal-header p {
+  margin: 0;
+  color: #6b7280;
+  font-weight: 600;
+}
+
+.clinic-info-modal-header button {
+  width: 38px;
+  height: 38px;
+  border: none;
+  border-radius: 10px;
+  background-color: #f3f4f6;
+  color: #111827;
+  font-size: 22px;
+  cursor: pointer;
+}
+
+.clinic-info-form {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 16px;
+}
+
+.clinic-info-form .full-width,
+.clinic-info-modal-actions {
+  grid-column: 1 / -1;
+}
+
+.clinic-info-modal-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 12px;
+}
+
+.clinic-info-modal-actions button {
+  padding: 12px 16px;
+  border: none;
+  border-radius: 12px;
+  background-color: #2563eb;
+  color: white;
+  font-weight: 900;
+  cursor: pointer;
+}
+
+.clinic-info-modal-actions button:disabled {
+  opacity: 0.7;
+  cursor: not-allowed;
+}
+
+.clinic-info-modal-actions .secondary-button {
+  background-color: #e5e7eb;
+  color: #111827;
+}
+
+@media (max-width: 1200px) {
+  .clinic-contact-grid,
+  .client-doctors-grid,
+  .client-services-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 700px) {
+  .client-clinic-info-hero {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .client-clinic-section-header,
+  .client-service-footer,
+  .clinic-info-modal-actions {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .client-clinic-info-hero button {
+    width: 100%;
+  }
+
+  .clinic-contact-grid,
+  .client-doctors-grid,
+  .client-services-grid,
+  .client-doctor-details,
+  .clinic-info-form {
+    grid-template-columns: 1fr;
+  }
+
+  .client-doctor-card {
+    grid-template-columns: 52px 1fr;
+  }
+
+  .client-doctor-card .clinic-info-edit-button {
+    grid-column: 1 / -1;
+  }
+}

@@ -1,0 +1,36 @@
+.dashboard-page {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.dashboard-welcome-card {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 18px;
+}
+
+.dashboard-welcome-card h1 {
+  margin: 0 0 8px;
+}
+
+.dashboard-welcome-card p {
+  margin: 0;
+  color: #6b7280;
+}
+
+.dashboard-welcome-card button {
+  padding: 12px 18px;
+  border: none;
+  border-radius: 12px;
+  background-color: #2563eb;
+  color: white;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.dashboard-welcome-card button:hover {
+  background-color: #1d4ed8;
+}
+

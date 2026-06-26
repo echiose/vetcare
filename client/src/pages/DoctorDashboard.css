@@ -1,0 +1,384 @@
+/* Doctor dashboard top statistics */
+
+.doctor-top-stats {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 18px;
+}
+
+.doctor-stat-card {
+  min-height: 145px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.doctor-stat-card span {
+  display: block;
+  color: #14532d;
+  font-size: 16px;
+  font-weight: 800;
+  line-height: 1.35;
+}
+
+.doctor-stat-card strong {
+  font-size: 42px;
+  line-height: 1;
+  margin: 12px 0;
+}
+
+.doctor-stat-card small {
+  color: #6b7280;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+/* Main doctor dashboard layout */
+
+.doctor-main-grid {
+  display: grid;
+  grid-template-columns: 0.95fr 1.25fr;
+  gap: 18px;
+  align-items: stretch;
+}
+
+/* Card headers */
+
+.doctor-card-header {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 18px;
+}
+
+.doctor-card-header h2 {
+  margin: 0 0 6px;
+  color: #14532d;
+  font-size: 22px;
+}
+
+.doctor-card-header p {
+  margin: 0;
+  color: #6b7280;
+  font-size: 14px;
+}
+
+.doctor-card-header > span {
+  width: 38px;
+  height: 38px;
+  border-radius: 12px;
+  background-color: #eff6ff;
+  color: #2563eb;
+  font-weight: 900;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Today's appointments list */
+
+.today-appointments-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.today-appointment-item {
+  width: 100%;
+  border: 1px solid #e5e7eb;
+  background-color: white;
+  border-radius: 14px;
+  padding: 14px;
+  display: grid;
+  grid-template-columns: 48px 1fr auto;
+  align-items: center;
+  gap: 14px;
+  cursor: pointer;
+  text-align: left;
+  transition: 0.2s;
+}
+
+.today-appointment-item:hover {
+  border-color: #93c5fd;
+  background-color: #f8fbff;
+  transform: translateY(-1px);
+}
+
+.today-appointment-item.active {
+  background-color: #eff6ff;
+  border-color: #3b82f6;
+}
+
+.appointment-pet-avatar {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #1f6f5f, #2563eb);
+  color: white;
+  font-size: 18px;
+  font-weight: 900;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.appointment-list-info {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.appointment-list-info strong {
+  color: #111827;
+  font-size: 15px;
+}
+
+.appointment-list-info span {
+  color: #2563eb;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.appointment-list-info small {
+  color: #6b7280;
+  font-size: 12px;
+}
+
+.appointment-list-time {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 8px;
+}
+
+.appointment-list-time strong {
+  color: #111827;
+  font-size: 16px;
+}
+
+/* Patient details */
+
+.patient-main-info {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 16px;
+  border-radius: 16px;
+  background-color: #f8fbff;
+  margin-bottom: 18px;
+}
+
+.patient-avatar-large {
+  width: 70px;
+  height: 70px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #1f6f5f, #2563eb);
+  color: white;
+  font-size: 28px;
+  font-weight: 900;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.patient-main-info h3 {
+  margin: 0;
+  font-size: 24px;
+  color: #14532d;
+}
+
+.patient-main-info p {
+  margin: 6px 0 0;
+  color: #6b7280;
+  font-weight: 700;
+}
+
+.patient-details-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 14px;
+  margin-bottom: 18px;
+}
+
+.patient-details-grid div {
+  padding: 12px;
+  border-radius: 12px;
+  background-color: #f9fafb;
+}
+
+.patient-details-grid span {
+  display: block;
+  margin-bottom: 6px;
+  color: #6b7280;
+  font-size: 12px;
+  font-weight: 800;
+}
+
+.patient-details-grid strong {
+  color: #111827;
+  font-size: 14px;
+}
+
+/* Patient sections */
+
+.patient-section {
+  margin-top: 16px;
+}
+
+.patient-section h4 {
+  margin: 0 0 8px;
+  color: #14532d;
+  font-size: 16px;
+}
+
+.patient-section p {
+  margin: 0;
+  color: #6b7280;
+}
+
+/* Allergies */
+
+.patient-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.tag-danger {
+  padding: 7px 10px;
+  border-radius: 999px;
+  background-color: #fee2e2;
+  color: #991b1b;
+  font-size: 12px;
+  font-weight: 800;
+}
+
+/* Vaccinations */
+
+.vaccination-cards {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.vaccination-card {
+  min-width: 160px;
+  padding: 14px;
+  border-radius: 16px;
+  background-color: #ecfdf5;
+  border: 1px solid #bbf7d0;
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+}
+
+.vaccination-icon {
+  width: 36px;
+  height: 36px;
+  border-radius: 12px;
+  background-color: #dcfce7;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 18px;
+}
+
+.vaccination-info {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.vaccination-info strong {
+  color: #14532d;
+  font-size: 16px;
+  font-weight: 900;
+}
+
+.vaccination-info span {
+  color: #166534;
+  font-size: 13px;
+  font-weight: 800;
+}
+
+.vaccination-info small {
+  color: #6b7280;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+/* Buttons */
+
+.open-records-button {
+  margin-top: 20px;
+  width: 100%;
+  padding: 13px 18px;
+  border: none;
+  border-radius: 12px;
+  background-color: #2563eb;
+  color: white;
+  font-weight: 900;
+  cursor: pointer;
+}
+
+.open-records-button:hover {
+  background-color: #1d4ed8;
+}
+
+/* Empty state */
+
+.empty-doctor-box {
+  padding: 26px;
+  border-radius: 16px;
+  background-color: #f9fafb;
+  text-align: center;
+}
+
+.empty-doctor-box h3 {
+  margin: 0 0 8px;
+  color: #14532d;
+}
+
+.empty-doctor-box p {
+  margin: 0;
+  color: #6b7280;
+}
+
+/* Responsive */
+
+@media (max-width: 1400px) {
+  .doctor-top-stats {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .doctor-main-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .patient-details-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 700px) {
+  .doctor-top-stats {
+    grid-template-columns: 1fr;
+  }
+
+  .today-appointment-item {
+    grid-template-columns: 42px 1fr;
+  }
+
+  .appointment-list-time {
+    grid-column: 1 / -1;
+    align-items: flex-start;
+  }
+
+  .patient-details-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .vaccination-card {
+    width: 100%;
+  }
+}

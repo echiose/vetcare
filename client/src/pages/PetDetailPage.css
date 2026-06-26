@@ -1,0 +1,445 @@
+.pet-detail-page {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.pet-detail-hero {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+}
+
+.pet-detail-title {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+}
+
+.pet-detail-avatar {
+  width: 70px;
+  height: 70px;
+  border-radius: 18px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #dbeafe;
+  color: #1d4ed8;
+  font-size: 30px;
+  font-weight: 900;
+}
+
+.pet-detail-title h1,
+.pet-detail-card h2,
+.pet-vaccine-alert-card h2 {
+  margin: 0 0 6px;
+  color: #14532d;
+}
+
+.pet-detail-title p,
+.pet-detail-section-header p {
+  margin: 0;
+  color: #6b7280;
+  font-weight: 700;
+}
+
+.pet-detail-actions {
+  display: flex;
+  gap: 12px;
+}
+
+.pet-detail-actions button,
+.pet-detail-section-header button,
+.pet-detail-form button {
+  padding: 12px 15px;
+  border: none;
+  border-radius: 12px;
+  background-color: #2563eb;
+  color: white;
+  font-weight: 900;
+  cursor: pointer;
+}
+
+.pet-detail-actions button:hover,
+.pet-detail-section-header button:hover,
+.pet-detail-form button:hover {
+  background-color: #1d4ed8;
+}
+
+.pet-detail-modal-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 5000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+  background: rgba(15, 23, 42, 0.45);
+}
+
+.pet-detail-modal-card {
+  width: 100%;
+  max-width: 720px;
+  max-height: 90vh;
+  overflow-y: auto;
+  padding: 24px;
+  border-radius: 16px;
+  background: white;
+  box-shadow: 0 24px 70px rgba(15, 23, 42, 0.28);
+}
+
+.pet-detail-modal-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 18px;
+}
+
+.pet-detail-modal-header h2 {
+  margin: 0 0 6px;
+  color: #14532d;
+}
+
+.pet-detail-modal-header p {
+  margin: 0;
+  color: #6b7280;
+  font-weight: 700;
+}
+
+.pet-detail-modal-header button {
+  width: 36px;
+  height: 36px;
+  border: none;
+  border-radius: 10px;
+  background: #fee2e2;
+  color: #991b1b;
+  font-size: 18px;
+  font-weight: 900;
+  cursor: pointer;
+}
+
+.pet-detail-edit-form {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 14px;
+}
+
+.pet-detail-edit-form label {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  color: #14532d;
+  font-size: 14px;
+  font-weight: 900;
+}
+
+.pet-detail-edit-form input,
+.pet-detail-edit-form select,
+.pet-detail-edit-form textarea {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 11px 12px;
+  border: 1px solid #d1d5db;
+  border-radius: 10px;
+  font-size: 14px;
+}
+
+.pet-detail-edit-notes {
+  grid-column: 1 / -1;
+}
+
+.pet-detail-edit-notes textarea {
+  min-height: 100px;
+  resize: vertical;
+}
+
+.pet-detail-edit-actions {
+  grid-column: 1 / -1;
+  display: flex;
+  gap: 12px;
+  margin-top: 4px;
+}
+
+.pet-detail-edit-actions button {
+  padding: 12px 16px;
+  border: none;
+  border-radius: 10px;
+  background-color: #2563eb;
+  color: white;
+  font-weight: 900;
+  cursor: pointer;
+}
+
+.pet-detail-edit-actions button:last-child {
+  background-color: #e5e7eb;
+  color: #374151;
+}
+
+.pet-detail-edit-actions button:disabled {
+  background-color: #93c5fd;
+  cursor: not-allowed;
+}
+
+.pet-vaccine-alert-card,
+.pet-detail-card {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.pet-detail-tabs-card {
+  padding: 14px;
+}
+
+.pet-detail-tabs {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+}
+
+.pet-detail-tabs button {
+  padding: 12px 14px;
+  border: 1px solid #bfdbfe;
+  border-radius: 12px;
+  background-color: #eff6ff;
+  color: #1d4ed8;
+  font-weight: 900;
+  cursor: pointer;
+}
+
+.pet-detail-tabs button:hover,
+.pet-detail-tabs button.active {
+  background-color: #2563eb;
+  color: white;
+}
+
+.pet-vaccine-alert-list {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+}
+
+.pet-vaccine-alert,
+.pet-detail-vaccine,
+.pet-detail-appointment,
+.pet-detail-timeline-item {
+  padding: 14px;
+  border-radius: 14px;
+  background-color: #f8fbff;
+  border: 1px solid #e5e7eb;
+}
+
+.pet-vaccine-alert {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.pet-vaccine-alert strong,
+.pet-detail-vaccine strong,
+.pet-detail-appointment strong,
+.pet-detail-timeline-item strong {
+  color: #111827;
+}
+
+.pet-vaccine-alert span,
+.pet-detail-vaccine span,
+.pet-detail-appointment span,
+.pet-detail-timeline-item span {
+  color: #6b7280;
+  font-size: 13px;
+  font-weight: 800;
+}
+
+.pet-vaccine-alert.overdue,
+.pet-detail-vaccine.overdue {
+  background-color: #fee2e2;
+  border-color: #fecaca;
+}
+
+.pet-vaccine-alert.due-soon,
+.pet-detail-vaccine.due-soon {
+  background-color: #fef3c7;
+  border-color: #fde68a;
+}
+
+.pet-detail-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+  align-items: start;
+}
+
+.pet-detail-info-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 12px;
+}
+
+.pet-detail-info-grid div {
+  padding: 14px;
+  border-radius: 14px;
+  background-color: #f9fafb;
+  border: 1px solid #e5e7eb;
+}
+
+.pet-detail-info-grid span {
+  display: block;
+  margin-bottom: 6px;
+  color: #6b7280;
+  font-size: 12px;
+  font-weight: 900;
+}
+
+.pet-detail-info-grid strong {
+  color: #111827;
+  overflow-wrap: anywhere;
+}
+
+.pet-detail-notes h3 {
+  margin: 0 0 8px;
+  color: #14532d;
+}
+
+.pet-detail-notes p,
+.pet-detail-empty,
+.pet-detail-timeline-item p {
+  margin: 0;
+  color: #6b7280;
+  font-weight: 600;
+  line-height: 1.5;
+}
+
+.pet-detail-section-header {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.pet-detail-form {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+  padding: 14px;
+  border-radius: 14px;
+  background-color: #f8fbff;
+  border: 1px solid #bfdbfe;
+}
+
+.pet-detail-form input,
+.pet-detail-form textarea {
+  padding: 11px 12px;
+  border: 1px solid #d1d5db;
+  border-radius: 10px;
+  font-size: 14px;
+}
+
+.pet-detail-form textarea {
+  grid-column: 1 / -1;
+  min-height: 76px;
+  resize: vertical;
+}
+
+.pet-detail-allergy-form {
+  grid-template-columns: 1fr auto;
+}
+
+.pet-detail-allergy-form textarea {
+  grid-column: 1 / -1;
+}
+
+.pet-detail-allergy-form button {
+  width: fit-content;
+}
+
+.pet-detail-vaccination-list,
+.pet-detail-appointments,
+.pet-detail-timeline {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.pet-detail-vaccine {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.pet-detail-vaccine div,
+.pet-detail-appointment {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.pet-detail-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.pet-detail-tags span {
+  padding: 8px 12px;
+  border-radius: 999px;
+  background-color: #fee2e2;
+  color: #991b1b;
+  font-size: 13px;
+  font-weight: 900;
+}
+
+.pet-detail-timeline-item {
+  display: grid;
+  grid-template-columns: 1.2fr 1fr 0.7fr;
+  gap: 12px;
+}
+
+.pet-detail-timeline-item p {
+  grid-column: 1 / -1;
+}
+
+@media (max-width: 1100px) {
+  .pet-detail-grid,
+  .pet-vaccine-alert-list {
+    grid-template-columns: 1fr;
+  }
+
+  .pet-detail-timeline-item {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 700px) {
+  .pet-detail-hero,
+  .pet-detail-section-header {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .pet-detail-title,
+  .pet-detail-actions,
+  .pet-detail-vaccine {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .pet-detail-actions button,
+  .pet-detail-section-header button,
+  .pet-detail-form button {
+    width: 100%;
+  }
+
+  .pet-detail-info-grid,
+  .pet-detail-form,
+  .pet-detail-edit-form,
+  .pet-detail-tabs {
+    grid-template-columns: 1fr;
+  }
+
+  .pet-detail-edit-actions {
+    flex-direction: column;
+  }
+}

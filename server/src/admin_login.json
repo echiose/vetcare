@@ -1,0 +1,15 @@
+{
+    "message": "Login successful",
+    "data": {
+        "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6ImVlZDM3YjVjLWUwMTQtNDQwYy1hYTdjLTA3ZDdmOWU3ZTVlNyIsInJvbGUiOiJBRE1JTiIsImVtYWlsIjoiYWRtaW5AdmV0Y2FyZS5jb20iLCJpYXQiOjE3NzkzMTA2MTQsImV4cCI6MTc3OTkxNTQxNH0.7-2FyXxKyCC1JgD0XsZXregLAnY-9NiV1KUAUYect_Y",
+        "user": {
+            "id": "eed37b5c-e014-440c-aa7c-07d7f9e7e5e7",
+            "name": "VetCare Admin",
+            "email": "admin@vetcare.com",
+            "phone": null,
+            "role": "ADMIN",
+            "ownerProfile": null,
+            "doctorProfile": null
+        }
+    }
+}

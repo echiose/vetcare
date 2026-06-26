@@ -1,0 +1,163 @@
+.clinic-settings-page {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.clinic-settings-top-card {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+}
+
+.clinic-settings-top-card h1 {
+  margin: 0 0 8px;
+  color: #14532d;
+}
+
+.clinic-settings-top-card p {
+  margin: 0;
+  color: #6b7280;
+  font-weight: 600;
+}
+
+.clinic-settings-top-card button {
+  padding: 13px 18px;
+  border: none;
+  border-radius: 12px;
+  background-color: #2563eb;
+  color: white;
+  font-weight: 900;
+  cursor: pointer;
+}
+
+.clinic-settings-top-card button:hover {
+  background-color: #1d4ed8;
+}
+
+.clinic-settings-card {
+  padding: 28px;
+}
+
+.clinic-settings-form {
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+}
+
+.clinic-settings-section {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.clinic-settings-section h2 {
+  margin: 0;
+  color: #14532d;
+  font-size: 24px;
+}
+
+.settings-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(220px, 1fr));
+  gap: 16px;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+
+.form-group label {
+  color: #14532d;
+  font-size: 14px;
+  font-weight: 900;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+  padding: 12px 13px;
+  border: 1px solid #d1d5db;
+  border-radius: 12px;
+  font-size: 14px;
+  background-color: white;
+}
+
+.form-group textarea {
+  min-height: 100px;
+  resize: vertical;
+}
+
+.clinic-hours-preview {
+  padding: 18px;
+  border-radius: 16px;
+  background-color: #f8fbff;
+  border: 1px solid #dbeafe;
+}
+
+.clinic-hours-preview span {
+  display: block;
+  margin-bottom: 6px;
+  color: #2563eb;
+  font-size: 12px;
+  font-weight: 900;
+  text-transform: uppercase;
+  letter-spacing: 0.4px;
+}
+
+.clinic-hours-preview strong {
+  display: block;
+  color: #14532d;
+  font-size: 28px;
+  font-weight: 900;
+}
+
+.clinic-hours-preview p {
+  margin: 8px 0 0;
+  color: #6b7280;
+  font-weight: 600;
+}
+
+.clinic-settings-actions {
+  display: flex;
+  justify-content: flex-end;
+}
+
+.clinic-settings-actions button {
+  padding: 14px 22px;
+  border: none;
+  border-radius: 14px;
+  background-color: #2563eb;
+  color: white;
+  font-size: 15px;
+  font-weight: 900;
+  cursor: pointer;
+}
+
+.clinic-settings-actions button:hover {
+  background-color: #1d4ed8;
+}
+
+.clinic-settings-actions button:disabled {
+  background-color: #93c5fd;
+  cursor: not-allowed;
+}
+
+@media (max-width: 850px) {
+  .clinic-settings-top-card {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .settings-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .clinic-settings-actions button,
+  .clinic-settings-top-card button {
+    width: 100%;
+  }
+}

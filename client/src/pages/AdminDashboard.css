@@ -1,0 +1,501 @@
+/* New admin dashboard layout */
+
+.admin-dashboard-new-layout {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.dashboard-top-row {
+  display: grid;
+  grid-template-columns: 260px 1fr 250px;
+  gap: 18px;
+  align-items: stretch;
+}
+
+.dashboard-middle-row {
+  display: grid;
+  grid-template-columns: 1.25fr 0.95fr;
+  gap: 18px;
+  align-items: stretch;
+}
+
+.dashboard-card {
+  background-color: white;
+  border: 1px solid #e5e7eb;
+  border-radius: 16px;
+  padding: 22px;
+  box-shadow: 0 8px 22px rgba(15, 23, 42, 0.04);
+}
+
+.dashboard-card h2 {
+  margin: 0 0 14px;
+  color: #14532d;
+  font-size: 20px;
+}
+
+/* Revenue card */
+
+.revenue-card {
+  min-height: 130px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.revenue-card strong {
+  display: block;
+  margin-top: 18px;
+  font-size: 44px;
+  color: #111827;
+  text-align: center;
+}
+
+/* This month card */
+
+.month-overview-card {
+  display: grid;
+  grid-template-columns: 1fr 0.85fr;
+  gap: 28px;
+  align-items: center;
+}
+
+.month-chart-side {
+  text-align: center;
+}
+
+.month-chart-side h2 {
+  text-align: left;
+}
+
+.month-chart-side p {
+  margin: -6px 0 16px;
+  color: #374151;
+  font-weight: 700;
+}
+
+/* Popular doctor / service */
+
+.popular-side h2 {
+  margin-top: 0;
+}
+
+.popular-side ol {
+  margin: 0;
+  padding-left: 22px;
+}
+
+.popular-side li {
+  margin-bottom: 8px;
+  font-weight: 800;
+  color: #111827;
+}
+
+.popular-side span {
+  color: #6b7280;
+  font-weight: 600;
+}
+
+.popular-side p {
+  color: #6b7280;
+}
+
+.dashboard-divider {
+  height: 2px;
+  background-color: #166534;
+  opacity: 0.8;
+  margin: 18px 0;
+}
+
+/* Donut chart */
+
+.donut-wrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 18px;
+}
+
+.donut-chart {
+  width: 250px;
+  height: 250px;
+  border-radius: 50%;
+  position: relative;
+}
+
+.donut-hole {
+  position: absolute;
+  width: 105px;
+  height: 105px;
+  background-color: white;
+  border-radius: 50%;
+  inset: 50%;
+  transform: translate(-50%, -50%);
+}
+
+.donut-legend {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px 14px;
+  font-size: 13px;
+  font-weight: 800;
+}
+
+.legend-item {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.legend-item::before {
+  content: "";
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+}
+
+.legend-item.requested::before {
+  background-color: #facc15;
+}
+
+.legend-item.confirmed::before {
+  background-color: #22c55e;
+}
+
+.legend-item.completed::before {
+  background-color: #3b82f6;
+}
+
+.legend-item.cancelled::before {
+  background-color: #ef4444;
+}
+
+/* Emails / Users mini metrics */
+
+.mini-metrics {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 0;
+  text-align: center;
+}
+
+.users-card .mini-metrics {
+  grid-template-columns: repeat(2, 1fr);
+}
+
+.mini-metrics div {
+  border-right: 2px solid #166534;
+}
+
+.mini-metrics div:last-child {
+  border-right: none;
+}
+
+.mini-metrics span {
+  display: block;
+  font-size: 14px;
+  font-weight: 800;
+  color: #111827;
+  margin-bottom: 8px;
+}
+
+.mini-metrics strong {
+  font-size: 32px;
+}
+
+.warning-text {
+  color: #b45309;
+}
+
+.success-text {
+  color: #15803d;
+}
+
+.danger-text {
+  color: #dc2626;
+}
+
+.info-text {
+  color: #2563eb;
+}
+
+/* Email type labels */
+
+.email-types {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 18px;
+}
+
+.email-types span,
+.clients-this-month {
+  padding: 7px 10px;
+  border-radius: 999px;
+  background-color: #eff6ff;
+  color: #1d4ed8;
+  font-size: 13px;
+  font-weight: 800;
+}
+
+.clients-this-month {
+  display: inline-block;
+  margin-top: 18px;
+}
+
+/* Weekly bar chart */
+
+.weekly-chart-card {
+  min-height: 330px;
+}
+
+.weekly-chart-card h2 {
+  text-align: center;
+}
+
+.bar-chart {
+  height: 250px;
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 14px;
+  align-items: end;
+  padding: 12px 8px 0;
+  border-left: 1px solid #e5e7eb;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.bar-item {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  align-items: center;
+}
+
+.bar-track {
+  width: 100%;
+  height: 200px;
+  display: flex;
+  align-items: flex-end;
+}
+
+.bar-fill {
+  width: 100%;
+  min-height: 8px;
+  background-color: #3b82f6;
+  border-radius: 8px 8px 0 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-weight: 800;
+  font-size: 12px;
+}
+
+.bar-item p {
+  margin: 8px 0 0;
+  font-size: 12px;
+  color: #111827;
+}
+
+/* Today's appointments table */
+
+.table-wrapper {
+  overflow-x: auto;
+}
+
+.dashboard-table {
+  width: 100%;
+  min-width: 900px;
+  border-collapse: collapse;
+  font-size: 14px;
+}
+
+.dashboard-table th,
+.dashboard-table td {
+  padding: 12px 10px;
+  border-bottom: 1px solid #e5e7eb;
+  text-align: left;
+}
+
+.dashboard-table th {
+  background-color: #f9fafb;
+  font-weight: 800;
+  color: #14532d;
+}
+
+/* Appointment status labels */
+
+.dashboard-status {
+  display: inline-block;
+  padding: 5px 10px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 800;
+}
+
+.dashboard-status.requested {
+  background-color: #fef3c7;
+  color: #92400e;
+}
+
+.dashboard-status.confirmed {
+  background-color: #dbeafe;
+  color: #1d4ed8;
+}
+
+.dashboard-status.completed {
+  background-color: #dcfce7;
+  color: #166534;
+}
+
+.dashboard-status.cancelled {
+  background-color: #fee2e2;
+  color: #991b1b;
+}
+
+/* Old stats-grid support, in case other dashboards use it */
+
+.dashboard-section {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.dashboard-section h2 {
+  margin: 0;
+  color: #14532d;
+  font-size: 22px;
+}
+
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(180px, 1fr));
+  gap: 18px;
+}
+
+.stat-card {
+  background-color: white;
+  border: 1px solid #e5e7eb;
+  border-radius: 16px;
+  padding: 22px;
+  box-shadow: 0 8px 22px rgba(15, 23, 42, 0.04);
+}
+
+.stat-card span {
+  display: block;
+  color: #6b7280;
+  font-size: 14px;
+  font-weight: 700;
+  margin-bottom: 12px;
+}
+
+.stat-card strong {
+  display: block;
+  color: #14532d;
+  font-size: 34px;
+  line-height: 1;
+}
+
+.stat-card.warning strong {
+  color: #b45309;
+}
+
+.stat-card.info strong {
+  color: #1d4ed8;
+}
+
+.stat-card.success strong {
+  color: #15803d;
+}
+
+.stat-card.danger strong {
+  color: #dc2626;
+}
+
+.stat-card.purple strong {
+  color: #7c3aed;
+}
+
+/* Alerts */
+
+.alert {
+  padding: 10px 12px;
+  border-radius: 8px;
+  font-size: 14px;
+}
+
+.alert-error {
+  background-color: #fee2e2;
+  color: #991b1b;
+}
+
+/* Responsive */
+
+@media (max-width: 1400px) {
+  .dashboard-top-row {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .users-card {
+    grid-column: 1 / -1;
+  }
+
+  .dashboard-middle-row {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 1200px) {
+  .stats-grid {
+    grid-template-columns: repeat(2, minmax(180px, 1fr));
+  }
+}
+
+@media (max-width: 900px) {
+  .dashboard-top-row,
+  .dashboard-middle-row,
+  .month-overview-card {
+    grid-template-columns: 1fr;
+  }
+
+  .dashboard-welcome-card {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .donut-chart {
+    width: 220px;
+    height: 220px;
+  }
+
+  .donut-hole {
+    width: 95px;
+    height: 95px;
+  }
+
+  .bar-chart {
+    overflow-x: auto;
+  }
+}
+
+@media (max-width: 700px) {
+  .stats-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .mini-metrics {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+
+  .mini-metrics div {
+    border-right: none;
+    border-bottom: 1px solid #d1d5db;
+    padding-bottom: 12px;
+  }
+
+  .mini-metrics div:last-child {
+    border-bottom: none;
+  }
+}

@@ -1,0 +1,499 @@
+.doctor-schedule-page {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.doctor-schedule-header-card {
+  background: #ffffff;
+  border: 1px solid #dbe4dc;
+  border-radius: 20px;
+  padding: 24px 28px;
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+  align-items: flex-start;
+}
+
+.doctor-schedule-header-card h1 {
+  margin: 0 0 8px;
+  color: #166534;
+  font-size: 42px;
+  font-weight: 800;
+}
+
+.doctor-schedule-header-card p {
+  margin: 0;
+  color: #6b7280;
+  font-size: 15px;
+}
+
+.doctor-schedule-toolbar {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.schedule-nav-button {
+  border: none;
+  border-radius: 12px;
+  padding: 12px 16px;
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.schedule-nav-button.primary {
+  background: #3166e3;
+  color: white;
+}
+
+.schedule-nav-button.primary:hover {
+  background: #2857c7;
+}
+
+.schedule-nav-button.secondary {
+  background: #eef2ff;
+  color: #1f3b8f;
+}
+
+.schedule-nav-button.secondary:hover {
+  background: #dfe7ff;
+}
+
+.doctor-schedule-week-label {
+  font-size: 18px;
+  font-weight: 700;
+  color: #166534;
+  padding-left: 4px;
+}
+
+.doctor-schedule-error,
+.doctor-schedule-empty {
+  background: #ffffff;
+  border: 1px solid #dbe4dc;
+  border-radius: 18px;
+  padding: 24px;
+  color: #6b7280;
+  font-weight: 600;
+}
+
+.doctor-schedule-error {
+  color: #b91c1c;
+  background: #fef2f2;
+  border-color: #fecaca;
+}
+
+.doctor-schedule-board {
+  background: #ffffff;
+  border: 1px solid #dbe4dc;
+  border-radius: 20px;
+  overflow: hidden;
+}
+
+.doctor-schedule-grid {
+  display: grid;
+  grid-template-columns: 90px repeat(7, minmax(150px, 1fr));
+  grid-template-rows: 56px auto;
+}
+
+.schedule-corner-cell {
+  background: #f7faf8;
+  border-right: 1px solid #dbe4dc;
+  border-bottom: 1px solid #dbe4dc;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  color: #166534;
+}
+
+.schedule-day-header {
+  background: #f7faf8;
+  border-right: 1px solid #dbe4dc;
+  border-bottom: 1px solid #dbe4dc;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 10px;
+  text-align: center;
+  font-weight: 700;
+  color: #166534;
+}
+
+.schedule-time-column {
+  position: relative;
+  border-right: 1px solid #dbe4dc;
+  background: #fbfcfb;
+}
+
+.schedule-time-label {
+  position: absolute;
+  left: 12px;
+  transform: translateY(-50%);
+  font-size: 13px;
+  font-weight: 700;
+  color: #64748b;
+}
+
+.schedule-day-column {
+  position: relative;
+  border-right: 1px solid #dbe4dc;
+  background:
+    repeating-linear-gradient(
+      to bottom,
+      #ffffff 0,
+      #ffffff calc(60px * 1.4 - 1px),
+      #edf1ee calc(60px * 1.4 - 1px),
+      #edf1ee calc(60px * 1.4)
+    );
+}
+
+.schedule-hour-line {
+  position: absolute;
+  left: 0;
+  right: 0;
+  height: 1px;
+  background: #e8eeea;
+}
+
+.schedule-day-empty {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  right: 12px;
+  font-size: 12px;
+  color: #9ca3af;
+}
+
+.schedule-appointment-card {
+  position: absolute;
+  left: 8px;
+  right: 8px;
+  border-radius: 14px;
+  padding: 10px 12px;
+  box-shadow: 0 8px 20px rgba(15, 23, 42, 0.08);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  border: 1px solid transparent;
+}
+
+.schedule-appointment-time {
+  font-size: 12px;
+  font-weight: 700;
+  color: #475569;
+}
+
+.schedule-appointment-room {
+  font-size: 14px;
+  font-weight: 800;
+  color: #166534;
+}
+
+.schedule-appointment-pet {
+  font-size: 16px;
+  font-weight: 800;
+  color: #111827;
+}
+
+.schedule-appointment-service {
+  font-size: 13px;
+  font-weight: 600;
+  color: #334155;
+}
+
+.status-confirmed {
+  background: #dbeafe;
+  border-color: #93c5fd;
+}
+
+.status-completed {
+  background: #dcfce7;
+  border-color: #86efac;
+}
+
+.status-pending {
+  background: #fef3c7;
+  border-color: #fcd34d;
+}
+
+.status-requested {
+  background: #fef3c7;
+  border-color: #fbbf24;
+}
+
+.status-default {
+  background: #f1f5f9;
+  border-color: #cbd5e1;
+}
+
+@media (max-width: 1400px) {
+  .doctor-schedule-board {
+    overflow-x: auto;
+  }
+
+  .doctor-schedule-grid {
+    min-width: 1200px;
+  }
+}
+
+@media (max-width: 900px) {
+  .doctor-schedule-header-card {
+    flex-direction: column;
+  }
+
+  .doctor-schedule-toolbar {
+    width: 100%;
+  }
+}
+.schedule-appointment-card {
+  cursor: pointer;
+}
+
+.schedule-appointment-card:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 12px 26px rgba(15, 23, 42, 0.14);
+}
+
+.schedule-modal-overlay {
+  position: fixed;
+  inset: 0;
+  background-color: rgba(15, 23, 42, 0.45);
+  backdrop-filter: blur(2px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+  z-index: 4000;
+}
+
+.schedule-modal-card {
+  width: 100%;
+  max-width: 900px;
+  max-height: 90vh;
+  overflow-y: auto;
+  background-color: white;
+  border-radius: 22px;
+  padding: 28px;
+  box-shadow: 0 24px 70px rgba(15, 23, 42, 0.28);
+  animation: scheduleModalIn 0.22s ease;
+}
+
+.schedule-modal-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 20px;
+}
+
+.schedule-modal-header h2 {
+  margin: 0;
+  color: #14532d;
+  font-size: 28px;
+}
+
+.schedule-modal-close {
+  width: 40px;
+  height: 40px;
+  border: none;
+  border-radius: 12px;
+  background-color: #fee2e2;
+  color: #991b1b;
+  font-size: 28px;
+  font-weight: 900;
+  cursor: pointer;
+  line-height: 1;
+}
+
+.schedule-modal-close:hover {
+  background-color: #fecaca;
+}
+
+.schedule-patient-main-info {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  padding: 18px;
+  border-radius: 18px;
+  background-color: #f8fbff;
+  margin-bottom: 20px;
+}
+
+.schedule-patient-avatar {
+  width: 78px;
+  height: 78px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #1f6f5f, #2563eb);
+  color: white;
+  font-size: 34px;
+  font-weight: 900;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.schedule-patient-main-info h3 {
+  margin: 0;
+  color: #14532d;
+  font-size: 30px;
+}
+
+.schedule-patient-main-info p {
+  margin: 6px 0 0;
+  color: #6b7280;
+  font-size: 16px;
+  font-weight: 800;
+}
+
+.schedule-patient-details-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 14px;
+  margin-bottom: 22px;
+}
+
+.schedule-patient-details-grid div {
+  padding: 14px;
+  border-radius: 14px;
+  background-color: #f9fafb;
+}
+
+.schedule-patient-details-grid span {
+  display: block;
+  margin-bottom: 7px;
+  color: #6b7280;
+  font-size: 12px;
+  font-weight: 900;
+}
+
+.schedule-patient-details-grid strong {
+  color: #111827;
+  font-size: 14px;
+  font-weight: 900;
+  line-height: 1.35;
+}
+
+.schedule-patient-section {
+  margin-top: 18px;
+}
+
+.schedule-patient-section h4 {
+  margin: 0 0 10px;
+  color: #14532d;
+  font-size: 18px;
+}
+
+.schedule-patient-section p {
+  margin: 0;
+  color: #4b5563;
+  font-weight: 700;
+}
+
+.schedule-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.schedule-allergy-tag {
+  padding: 8px 12px;
+  border-radius: 999px;
+  background-color: #fee2e2;
+  color: #991b1b;
+  font-size: 13px;
+  font-weight: 900;
+}
+
+.schedule-vaccination-cards {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.schedule-vaccination-card {
+  min-width: 190px;
+  padding: 16px;
+  border-radius: 16px;
+  background-color: #ecfdf5;
+  border: 1px solid #bbf7d0;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.schedule-vaccination-card strong {
+  color: #14532d;
+  font-size: 17px;
+  font-weight: 900;
+}
+
+.schedule-vaccination-card span {
+  color: #166534;
+  font-size: 13px;
+  font-weight: 800;
+}
+
+.schedule-vaccination-card small {
+  color: #6b7280;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+@keyframes scheduleModalIn {
+  from {
+    opacity: 0;
+    transform: translateY(-10px) scale(0.98);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@media (max-width: 900px) {
+  .schedule-patient-details-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .schedule-modal-card {
+    padding: 22px;
+  }
+}
+
+@media (max-width: 600px) {
+  .schedule-patient-main-info {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .schedule-patient-details-grid {
+    grid-template-columns: 1fr;
+  }
+}.schedule-modal-actions {
+  margin-top: 24px;
+  display: flex;
+  justify-content: flex-end;
+}
+
+.complete-appointment-button {
+  padding: 13px 18px;
+  border: none;
+  border-radius: 12px;
+  background-color: #22c55e;
+  color: white;
+  font-size: 14px;
+  font-weight: 900;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.complete-appointment-button:hover {
+  background-color: #16a34a;
+  transform: translateY(-1px);
+}
